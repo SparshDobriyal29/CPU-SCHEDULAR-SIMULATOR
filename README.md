@@ -21,7 +21,8 @@ A simple C++ program to demonstrate and compare several common CPU scheduling al
 2.  **Run the Executable:**
     Once compiled, run the program with this command:
     ```bash
-    ./scheduler.exe
+    # On Linux or macOS
+    ./scheduler
 
     # On Windows
     .\scheduler.exe
